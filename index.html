@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f7f8f4"><meta name="description" content="A private, local-first tracker for your lifetime Qaza journey.">
+  <title>QAZA-E-UMRI — Your Lifetime Qaza Journey. Every Prayer Matters.</title>
+  <script>try{const t=localStorage.getItem('fk-theme');document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch{}</script>
+  <link rel="manifest" href="manifest.json"><link rel="icon" href="icon.svg"><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-head"><a class="brand" href="#home" aria-label="Qaza-E-Umri home"><span class="brand-mark">ق</span><span><b lang="ar" dir="rtl">قَضَاء عُمْرِي</b><small>QAZA-E-UMRI</small></span></a><button class="icon-btn drawer-close" id="drawer-close" aria-label="Close navigation">×</button></div>
+    <div class="sidebar-nav-scroll"><div class="nav-label">YOUR SPACE</div>
+    <nav id="main-nav" aria-label="Main navigation">
+      <a href="#home" data-page="home" class="nav-link"><span>⌂</span> Home</a>
+      <a href="#dashboard" data-page="dashboard" class="nav-link"><span>◫</span> Dashboard</a>
+      <a href="#tracker" data-page="tracker" class="nav-link"><span>✓</span> Daily tracker</a>
+      <a href="#bulk" data-page="bulk" class="nav-link"><span>＋</span> Bulk completion</a>
+      <a href="#balances" data-page="balances" class="nav-link"><span>◉</span> Prayer balances</a>
+      <a href="#calendar" data-page="calendar" class="nav-link"><span>▦</span> Calendar</a>
+      <a href="#history" data-page="history" class="nav-link"><span>↺</span> History</a>
+      <a href="#analytics" data-page="analytics" class="nav-link"><span>⌁</span> Analytics</a>
+      <a href="#calculator" data-page="calculator" class="nav-link"><span>◷</span> Finish estimate</a>
+      <a href="#women" data-page="women" class="nav-link" id="women-nav" hidden><span>♡</span> Women's prayer management</a>
+    </nav>
+    <div class="sidebar-bottom"><a href="#safety" data-page="safety" class="nav-link"><span>♧</span> Data safety</a><a href="#settings" data-page="settings" class="nav-link"><span>⚙</span> Settings</a><a href="#privacy" data-page="privacy" class="nav-link"><span>◇</span> Privacy &amp; guidance</a><a href="#about" data-page="about" class="nav-link"><span>ⓘ</span> About</a><div class="local-badge"><i></i> Stored on this device</div></div></div>
+  </aside>
+  <main class="main-area">
+    <header class="topbar"><button class="icon-btn mobile-menu" id="menu-btn" aria-label="Open navigation">☰</button><div class="crumb" id="crumb">Welcome</div><div class="top-actions"><span class="storage-pill" id="storage-pill">Local mode</span><button class="icon-btn theme-toggle" id="theme-toggle" aria-label="Toggle theme"><span id="theme-icon">☀</span></button><button class="avatar" id="profile-shortcut" aria-label="Settings">S</button></div></header>
+    <div id="view" class="view" tabindex="-1"></div>
+    <footer class="app-footer"><span>QAZA-E-UMRI <i>·</i> Your Lifetime Qaza Journey. Every Prayer Matters.</span><span>Private by design <b>✦</b></span></footer>
+  </main>
+</div>
+<button class="drawer-overlay" id="drawer-overlay" tabindex="-1" aria-label="Close navigation"></button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<dialog id="modal" class="modal"></dialog>
+<script src="app.js"></script>
+<script>if('serviceWorker' in navigator && (location.protocol==='https:' || location.hostname==='localhost')) navigator.serviceWorker.register('./sw.js').catch(()=>{});</script></body></html>
